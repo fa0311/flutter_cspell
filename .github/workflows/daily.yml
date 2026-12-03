@@ -16,6 +16,9 @@ permissions:
 jobs:
   daily:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
       - uses: dart-lang/setup-dart@v1
@@ -23,7 +26,7 @@ jobs:
           sdk: stable
       - uses: actions/setup-node@v4
         with:
-          node-version: "latest"
+          node-version: "24"
 
       - name: Pub get
         run: dart pub get
@@ -60,10 +63,10 @@ jobs:
 
       - name: Commit
         if: github.ref == 'refs/heads/main'
-        continue-on-error: true
         run: |
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --global user.name "GitHub Action"
-          git add .
+          git add -- dict/{flutter,dart,pubdev}-cspell.txt
+          if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update"
           git push origin main
