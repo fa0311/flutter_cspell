@@ -24,14 +24,15 @@ inmobi
 ironsource
 jnigen
 liftoffmonetize
+litert
 maio
+mediapipe
 mintegral
 mobx
 mocktail
 moloco
 msix
 mytarget
-octo
 pageloader
 pana
 pangle
@@ -44,6 +45,7 @@ riverpod
 routemaster
 rxdart
 scrollables
+sembast
 skeletonizer
 slugid
 sqflite
@@ -53,4 +55,5 @@ treeview
 wakelock
 webcrypto
 webdev
+webrtc
 wkwebview

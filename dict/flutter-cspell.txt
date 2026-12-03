@@ -80,7 +80,6 @@ arima
 arimo
 arizonia
 armata
-armv
 arrowshape
 arrowtriangle
 artifika
@@ -898,12 +897,14 @@ osmigration
 osmin
 osplatform
 osplugin
+osprivacy
 osproject
 osscroll
 osselector
 ostap
 ostest
 osversion
+osvm
 osworkflow
 osxcframework
 otool
@@ -991,6 +992,7 @@ prosto
 proza
 ptoggle
 pubspec
+pubspecs
 purva
 qahiri
 qing
@@ -1103,6 +1105,7 @@ shrikhand
 siddham
 sidebyside
 siemreap
+sigabrt
 sigmar
 significand
 signika

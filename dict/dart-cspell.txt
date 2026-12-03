@@ -83,8 +83,11 @@ cascadable
 cblock
 cbnz
 cext
+cfarray
+cfdata
 cfecompile
 cfecrash
+cferror
 cfunction
 chadevirtualization
 chrono
@@ -125,6 +128,7 @@ csmagic
 csneg
 csslot
 cssurl
+cstack
 ctype
 cupertino
 customizer
@@ -389,14 +393,17 @@ hsubtract
 hsubtype
 hthis
 hthrow
+htmlform
 htmliframe
 htmlscript
 htracer
 htruncating
 htry
 httpadditional
+httpbasic
 httpbody
 httpcookie
+httpdigest
 httpheader
 httpmaximum
 httpmethod
@@ -421,6 +428,7 @@ idom
 idzone
 iids
 ilcompare
+imod
 impls
 importability
 imul
@@ -433,6 +441,7 @@ informamessage
 informations
 initprot
 inlinable
+inlinee
 inout
 inspectee
 instancetype
@@ -620,6 +629,7 @@ lequal
 libc
 libraryuri
 lielement
+linenumbers
 lineptr
 linkedit
 locationbar
@@ -702,6 +712,7 @@ noundefs
 nreloc
 nsarray
 nscached
+nsclient
 nscondition
 nsdata
 nsdeprecated
@@ -711,19 +722,23 @@ nshttpcookie
 nshttpurlrequest
 nshttpurlresponse
 nsinput
+nsinternet
 nsmguard
 nsmutable
 nsoperation
 nsresolver
+nsserver
 nsstring
 nsurl
 nsurlauthentication
 nsurlcache
 nsurlcredential
 nsurlnetwork
+nsurlprotection
 nsurlrequest
 nsurlresponse
 nsurlsession
+ntlm
 nullabilities
 nullary
 nullptr
@@ -808,6 +823,7 @@ qkey
 questionmark
 quic
 rasterizer
+rbld
 rects
 redirectee
 redirections
@@ -823,6 +839,7 @@ relaent
 relasz
 relement
 reloadable
+reloc
 reloff
 renamer
 renamings
@@ -857,6 +874,7 @@ sbcw
 sbfiz
 sbfm
 sbfx
+sccs
 scroller
 scrutinee
 scvtf
@@ -906,6 +924,7 @@ skewy
 sleb
 smiable
 smis
+smov
 snorm
 spacebar
 spacingandglyphs
@@ -945,6 +964,7 @@ stylesheet
 subexpression
 subkind
 sublist
+subnormals
 suborigin
 subpattern
 subrange
@@ -973,6 +993,7 @@ sxtx
 syment
 symtab
 synchronised
+synchronizable
 sysex
 systrace
 szero
@@ -990,6 +1011,7 @@ tfclasses
 tfilter
 timecode
 timeslice
+tlscipher
 tlshandshake
 tlsmaximum
 tlsminimum
@@ -1001,6 +1023,7 @@ trunc
 tryon
 tsan
 tspan
+tunchecked
 tvos
 tvossimulator
 typebounds
@@ -1047,9 +1070,11 @@ unsignaled
 unvalidated
 unwrapper
 upgrader
+urlauthentication
 urlcache
 urlconnection
 urlcredential
+urlprotection
 urlrequest
 urlresponse
 urlsession
@@ -1066,6 +1091,7 @@ validatable
 valuee
 valuefier
 varargs
+varint
 varyings
 vloc
 vmaddr
@@ -1084,6 +1110,7 @@ vmlibrary
 vmmenu
 vmname
 vmoffsets
+vmov
 vmpage
 vmplatform
 vmprogram
@@ -1102,6 +1129,7 @@ vmunit
 vmupdate
 vmview
 volumn
+vorr
 vrcoordinate
 vrdevice
 vrdisplay
@@ -1121,6 +1149,7 @@ webgl
 wheretype
 worklet
 worklist
+worklists
 workmap
 writeback
 writeln
