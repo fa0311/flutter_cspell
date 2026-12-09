@@ -155,6 +155,7 @@ ddccommand
 ddctype
 ddsinstance
 ddsrunner
+debuggables
 decimalpoint
 decr
 dedup
@@ -1093,6 +1094,7 @@ varargs
 varint
 varyings
 vloc
+vlqs
 vmaddr
 vmax
 vmbackend
