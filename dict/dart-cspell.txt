@@ -206,6 +206,7 @@ dtdconnection
 dtdevent
 dtdimpl
 dtdresponse
+dtds
 dtdservice
 dtdsnapshot
 dtdstream
