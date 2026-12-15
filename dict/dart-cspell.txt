@@ -56,7 +56,6 @@ bfxil
 bics
 bicw
 bidi
-binaryen
 biquad
 bitselect
 blankslate
@@ -158,7 +157,6 @@ ddsrunner
 debuggables
 decimalpoint
 decr
-dedup
 defaultable
 defaultstatus
 deflake

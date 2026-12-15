@@ -225,7 +225,6 @@ cisystem
 citi
 cmdline
 cocoapod
-cocoapods
 codesign
 codesigning
 codystar
@@ -1082,7 +1081,6 @@ saurashtra
 sawarabi
 schibsted
 schoolbell
-screenshotting
 scroller
 sdkartifacts
 sdkname
@@ -1188,7 +1186,6 @@ tangut
 tappable
 taprom
 tasa
-tauri
 taviraj
 tdur
 tegomin
