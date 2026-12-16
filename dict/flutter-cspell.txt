@@ -555,6 +555,7 @@ iosemulators
 iosenabled
 iosengine
 iosenvironment
+iosephemeral
 iosevka
 iosfeature
 iosframework
