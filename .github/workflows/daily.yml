@@ -33,12 +33,12 @@ jobs:
 
       - name: Clone flutter
         run: |
-          git clone --depth 1 https://github.com/flutter/flutter.git temp/flutter/flutter
+          git clone --depth 1 --branch stable https://github.com/flutter/flutter.git temp/flutter/flutter
           git clone --depth 1 https://github.com/flutter/packages.git temp/flutter/packages
 
       - name: Clone dart
         run: |
-          git clone --depth 1 https://github.com/dart-lang/sdk.git temp/dart-lang/sdk
+          git clone --depth 1 --branch stable https://github.com/dart-lang/sdk.git temp/dart-lang/sdk
           git clone --depth 1 https://github.com/dart-lang/core.git temp/dart-lang/core
           git clone --depth 1 https://github.com/dart-lang/test.git temp/dart-lang/test
           git clone --depth 1 https://github.com/dart-lang/mockito.git temp/dart-lang/mockito
