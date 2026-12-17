@@ -80,6 +80,7 @@ arima
 arimo
 arizonia
 armata
+armv
 arrowshape
 arrowtriangle
 artifika
@@ -259,7 +260,6 @@ darumadrop
 ddccanary
 ddckernel
 ddclibrary
-ddcsdk
 ddcstable
 ddslauncher
 deblur
@@ -555,7 +555,6 @@ iosemulators
 iosenabled
 iosengine
 iosenvironment
-iosephemeral
 iosevka
 iosfeature
 iosframework
@@ -685,7 +684,6 @@ lerp
 lessthan
 lexend
 libertinus
-libstdcxx
 libtessellator
 lijeva
 lilex
@@ -898,14 +896,12 @@ osmigration
 osmin
 osplatform
 osplugin
-osprivacy
 osproject
 osscroll
 osselector
 ostap
 ostest
 osversion
-osvm
 osworkflow
 osxcframework
 otool
@@ -993,7 +989,6 @@ prosto
 proza
 ptoggle
 pubspec
-pubspecs
 purva
 qahiri
 qing
@@ -1105,7 +1100,6 @@ shrikhand
 siddham
 sidebyside
 siemreap
-sigabrt
 sigmar
 significand
 signika
@@ -1260,7 +1254,6 @@ uichange
 uielement
 uielements
 uiframe
-uiisolate
 uimode
 uioverlay
 uioverlays
