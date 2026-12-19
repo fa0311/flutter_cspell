@@ -9,7 +9,6 @@ cronet
 csslib
 cupertino
 dartdoc
-dotenv
 dtexchange
 dwds
 ffigen
@@ -36,6 +35,7 @@ mytarget
 pageloader
 pana
 pangle
+pdfview
 petitparser
 pinput
 protoc
@@ -50,7 +50,6 @@ skeletonizer
 slugid
 sqflite
 storekit
-timeago
 treeview
 wakelock
 webcrypto
